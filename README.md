@@ -24,6 +24,7 @@ A portfolio of Python applications, games, and course exercises.
 | Auto Clicker | 27 September 2026 |
 | Encryption V2 | 24/11/26 |
 | Aircraft Takeoff Performance Model | 22 March 2026 (updated 28 May 2026) |
+| Monkeytype Bot | 14 December 2026 |
 
 ## 100 Days of Code course projects
 
@@ -48,5 +49,6 @@ A portfolio of Python applications, games, and course exercises.
 - [Auto Clicker](small-python-projects/autoclicker/README.md)
 - [Encryption V2](encryption_algorithm/README.md)
 - [Aircraft Takeoff Performance Model (VR Simulation)](aircraft-takeoff-performance-model/README.md)
+- [Monkeytype Bot](monkey_type_bot/README.md)
 
 Each project README lists its setup and limitations.
