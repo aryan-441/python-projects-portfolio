@@ -1,4 +1,4 @@
-# File Encryption — Python
+# File Encryption: Python
 
 This is a project I developed to explore how encryption algorithms work, particularly the mathematics behind them.
 
@@ -25,4 +25,4 @@ This project is for educational purposes and should not be relied upon for actua
 
 ## Status
 
-Under development.
+V2 completed
